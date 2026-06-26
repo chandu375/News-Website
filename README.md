@@ -1,1 +1,1 @@
-# News-Website
+esponsive News Website built using HTML and CSS.
